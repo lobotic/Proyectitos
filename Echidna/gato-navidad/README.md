@@ -14,13 +14,13 @@ El alumnado carga el proyecto en EchidnaML, prepara la postal con materiales con
 
 Cada círculo de la postal se conecta a una entrada MkMk de la placa:
 
-| Zona de la postal | Entrada en el programa | Qué cambia |
+| Zona de la postal | Entrada de la placa | Qué cambia |
 | --- | --- | --- |
-| HAT | i0 | Gorro: Papá Noel, elfo, cuernos de reno, chistera, estrella, lazo, gorro de lana u orejeras |
-| EYES | i1 | Ojos |
-| BODY | i2 | Color del gato (cabeza, cuerpo y cola a la vez) |
-| COSTUME | i3 | Traje: Papá Noel, elfo, reno, muñeco, árbol, galleta, jersey feo o pingüino |
-| ACCESSORIES | i4 | Accesorio: bufanda, regalo, collar de cascabeles, bastón, chocolate, luces enredadas o pescado |
+| HAT | A0 | Gorro: Papá Noel, elfo, cuernos de reno, chistera, estrella, lazo, gorro de lana u orejeras |
+| EYES | A1 | Ojos |
+| BODY | A2 | Color del gato (cabeza, cuerpo y cola a la vez) |
+| COSTUME | A3 | Traje: Papá Noel, elfo, reno, muñeco, árbol, galleta, jersey feo o pingüino |
+| ACCESSORIES | A6 | Accesorio: bufanda, regalo, collar de cascabeles, bastón, chocolate, luces enredadas o pescado |
 
 Cada toque pasa a la opción siguiente. Los gorros, los trajes y los accesorios incluyen también la opción de no llevar nada.
 
